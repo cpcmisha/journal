@@ -147,7 +147,6 @@ class PageController extends Controller
         string $content,
         ?string $metadataJson = null
     ): DataResponse {
-        $content = strip_tags($content);
 
         if (trim($content) === '') {
             try {
