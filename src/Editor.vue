@@ -332,7 +332,7 @@ export default {
 			}
 
 			const links = Array.from(
-				container.querySelectorAll('a[iswikilink]'),
+				container.querySelectorAll('a[iswikilink="true"]'),
 			)
 
 			if (links.length === 0) {
